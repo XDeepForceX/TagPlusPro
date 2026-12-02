@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tagplus",
+  "version": "${version}",
+  "name": "TagPlus",
+  "description": "Upgraded player nametags with health and ping, local nametag effects, 13 shoulder pets and armor durability cracks, all with HD textures. Press H for settings.",
+  "authors": ["TagPlus"],
+  "license": "MIT",
+  "icon": "assets/tagplus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.tagplus.TagPlusClient"]
+  },
+  "mixins": ["tagplus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
